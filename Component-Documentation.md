@@ -1,12 +1,12 @@
 ### Back Component
 ```
 <Back 
-                            warn={///*required: boolean}
-                            onBack={//custom function executes on click}
-                            alertMessage={//main string message}
-                            alertConfirmText={//confirm string}
-                            confirmAction={//confirm button functions}
-                            alertDenyText={//deny string}
-                            denyAction={//deny button functions}
+    warn={///*required: boolean}
+    onBack={//custom function executes on click}
+    alertMessage={//asks user question}
+    alertConfirmText={//confirms question}
+    confirmAction={//confirm button functions}
+    alertDenyText={//denies question}
+    denyAction={//deny button functions}
 >
 ```
