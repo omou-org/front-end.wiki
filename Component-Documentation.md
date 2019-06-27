@@ -3,10 +3,10 @@
 <Back 
                             warn={///*required: boolean}
                             onBack={//custom function executes on click}
-                            alertMessage={"Do you want to save your changes?"}
-                            alertConfirmText={"Yes, save changes"}
-                            confirmAction={"saveForm"}
-                            alertDenyText={"No, don't save changes"}
-                            denyAction={"default"}
+                            alertMessage={//main string message}
+                            alertConfirmText={//confirm string}
+                            confirmAction={//confirm button functions}
+                            alertDenyText={//deny string}
+                            denyAction={//deny button functions}
 >
 ```
