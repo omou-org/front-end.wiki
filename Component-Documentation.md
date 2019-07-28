@@ -21,7 +21,7 @@ A specific form section/component where a user can select for a specific day/dat
 <TimeSelector
     type = { // *required: "teacher" / "room" }
     id = { // *required: int }
-    initialSelect{ // *required: boolean. determines if you're setting an ongoing schedule or a 1 time schedule }
+    isRecurring = { // *required: boolean. if you're setting an ongoing schedule or a 1 time schedule }
     />
 ```
     
