@@ -43,6 +43,7 @@ GET: `/notes/`
 {
     user_id: 4,
 }
+```
 ### Response Body: 
 ``` 
 {
@@ -70,6 +71,7 @@ PUT: `/notes/`
     note_id: 1,
     title: "reminder for daniel to do things",
 }
+```
 ### Response Body 
 The updated note.
 ``` 
@@ -113,9 +115,11 @@ Request to get a list of up to 10 students with outstanding payments. These will
 GET: `/accounts/outstanding-payments` 
 ### Request Body 
 Given a specific time frame - "past hour","this day", "this week" 
+```
 {
      timeFrame: "past hour",
 }
+```
 ### Response Body 
 ``` 
 {
@@ -140,9 +144,11 @@ Request to get a list of all the sessions in a given time frame (day, week, mont
 GET: `/scheduler/sessions` 
 ### Request Body 
 Given a specific time frame - "past hour","this day", "this week" 
+```
 {
      timeFrame: "day",
 }
+```
 ### Response Body 
 ``` 
 {
