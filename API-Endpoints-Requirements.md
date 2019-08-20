@@ -136,17 +136,16 @@ Given a specific time frame - "past hour","this day", "this week"
 ``` 
 # Scheduler
 These endpoints are for getting, creating, and updating anything related to schedules (course sessions). For terminology, a "course" is an event with multiple "session" occurrences; a "session" is an occurrence of a course given a specific time/place. 
-## Get Sessions By time frame
+## Get Sessions By month
 ### Description
-Request to get a list of all the sessions in a given time frame (day, week, month). 
+Request to get a list of all the sessions in a given month. 
 
 ### Sample call
 GET: `/scheduler/sessions` 
 ### Request Body 
-Given a specific time frame - "past hour","this day", "this week" 
 ```
 {
-     timeFrame: "day",
+     month: "september",
 }
 ```
 ### Response Body 
