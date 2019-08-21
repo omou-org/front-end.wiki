@@ -168,3 +168,40 @@ GET: `/scheduler/sessions`
      }
   }
 ``` 
+
+
+## Delete Single Session
+### Description
+
+Request to delete a single occurrence of a session.
+
+### Sample call
+DELETE: `/scheduler/sessions/` 
+### Request Body 
+```
+{
+     sessionID: 1,
+}
+```
+### Response Body 
+```
+Should delete a single session
+```
+
+
+## Delete all sessions
+### Description
+Request to Delete all sessions in course
+
+### Sample call
+DELETE: `/scheduler/sessions/delete-all` 
+### Request Body 
+```
+{
+     courseID: 1,
+}
+```
+### Response Body 
+``` 
+Should delete all sessions per the courseID
+``` 
