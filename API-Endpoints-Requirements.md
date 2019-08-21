@@ -188,7 +188,6 @@ DELETE: `/scheduler/sessions/`
 Should delete a single session
 ```
 
-
 ## Delete All Sessions
 ### Description
 Request to Delete all sessions in course
@@ -207,6 +206,42 @@ Should delete all sessions per the courseID
 ``` 
 
 
-## Update Single Session
+## Post Single Course 
 ### Description
+Request to add a course
+
+### Sample call
+POST: `/scheduler/sessions/` 
+### Request Body 
+``` 
+1: {
+                course_id: 1,
+                title: "6th Grade Math Placement Test Prep",
+                schedule: {
+                    start_date: "2020-01-07",
+                    end_date: "2020-04-02",
+                    start_time: "T10:30",
+                    end_time: "T14:00",
+                    days: [2],
+                },
+                instructor_id: 10,
+                tuition: 450,
+                capacity: 20,
+                grade: 6,
+                description: "This course is to prepare 5th grade students to pass 
+                              the 6th grade math placement test. "
+                room_id: 2,
+                type: "C",
+                subject: "Math",
+                tags: ["Test Prep", "Common Core", "All School Districts"],
+                roster: [],
+``` 
+
+### Response Body 
+
+
+```
+Should upload a single event to courses
+```
+
 
