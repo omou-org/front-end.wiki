@@ -189,7 +189,7 @@ Should delete a single session
 ```
 
 
-## Delete all sessions
+## Delete All Sessions
 ### Description
 Request to Delete all sessions in course
 
@@ -205,3 +205,8 @@ DELETE: `/scheduler/sessions/delete-all`
 ``` 
 Should delete all sessions per the courseID
 ``` 
+
+
+## Update Single Session
+### Description
+
