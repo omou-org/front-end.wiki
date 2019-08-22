@@ -235,6 +235,8 @@ POST: `/scheduler/sessions/`
                 subject: "Math",
                 tags: ["Test Prep", "Common Core", "All School Districts"],
                 roster: [],
+    }
+
 ``` 
 
 ### Response Body 
