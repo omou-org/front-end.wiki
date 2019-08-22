@@ -197,7 +197,7 @@ DELETE: `/scheduler/sessions/delete-all`
 ### Request Body 
 ```
 {
-     courseID: 1,
+     CourseSessions: 1,
 }
 ```
 ### Response Body 
