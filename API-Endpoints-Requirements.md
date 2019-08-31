@@ -258,6 +258,7 @@ GET: `/payments/`
 ### Response format 
 
 ```
+{
     studentID1: {
         courseID1: {
             paymentID1: {
@@ -274,7 +275,8 @@ GET: `/payments/`
         courseID2, courseID3, courseID4, ...
     },
     // all students
-    studentID2, studentID3, studentID4, ....
+    studentID2, studentID3, studentID4, ...
+}
 ```
 
 ## Get Payment History (specific)
@@ -290,6 +292,7 @@ GET: `/payments/{student_id}`
 ### Response format 
 
 ```
+{
     courseID1: {
         paymentID1: {
             method: "Credit Card" / "Cash" / "Check", // payment method
@@ -303,6 +306,7 @@ GET: `/payments/{student_id}`
     },
     // all courses paid for the student
     courseID2, courseID3, courseID4, ...
+}
 ```
 
 ## Post Payment History
