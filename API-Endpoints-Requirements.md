@@ -241,9 +241,99 @@ POST: `/scheduler/sessions/`
 
 ### Response Body 
 
-
 ```
 Should upload a single event to courses
 ```
 
+# Payments
 
+## Get Payment History (general)
+
+### Description
+Gets the entire payment history for all students
+
+### Request format
+GET: `/payments/` 
+
+### Response format 
+
+```
+    studentID1: {
+        courseID1: {
+            paymentID1: {
+                method: "Credit Card" / "Cash" / "Check", // payment method
+                sessions: integer, // number of sessions paid for
+                date: date string, // date of payment
+                discount: array of strings, // discount for the payment (pulled from the general payment involving this specific payment - see post request)
+                fee: integer // any extra fees paid for the course (such as material fees)
+            },
+            // all payments for the course
+            paymentID2, paymentID3, paymentID4, ...
+        },
+        // all courses paid for the student
+        courseID2, courseID3, courseID4, ...
+    },
+    // all students
+    studentID2, studentID3, studentID4, ....
+```
+
+## Get Payment History (specific)
+
+Lower priority than the general `GET`
+
+### Description
+Gets the entire payment history for the given student 
+
+### Request format
+GET: `/payments/{student_id}` 
+
+### Response format 
+
+```
+    courseID1: {
+        paymentID1: {
+            method: "Credit Card" / "Cash" / "Check", // payment method
+            sessions: integer, // number of sessions paid for
+            date: date string, // date of payment
+            discount: array of strings // discount codes for the payment
+            fee: integer // any extra fees paid for the course (such as material fees)
+        },
+        // all payments for the course
+        paymentID2, paymentID3, paymentID4, ...
+    },
+    // all courses paid for the student
+    courseID2, courseID3, courseID4, ...
+```
+
+## Post Payment History
+
+### Description
+Post a payment for the given student 
+
+### Request format
+POST: `/payments/{student_id}` 
+
+### Request Body 
+```
+{
+    method: "Credit Card" / "Cash" / "Check", // payment method
+    payments: [
+        {
+            course_id: integer, // course paid for
+            sessions: integer, // number of sessions paid for
+            fee: integer // any extra fees paid for the course (such as material fees)
+        },
+        // as many paid for courses as necessary
+        {}, {}, {}, ...
+    ],
+    discount: array of strings // discount codes for the specific course paid
+}
+```
+
+### Response format 
+
+```
+Should post a payment to the student's history.
+Also add the current date to the posted payment.
+This payment should be broken up into its individual courses when the `get` request is called - apply discount, date, method to each course payment.
+```
