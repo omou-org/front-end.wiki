@@ -405,7 +405,7 @@ N/A
 ### Response format 
 
 ```
-{
+[{
     date_start: string,
     date_end: string, 
     course: {
@@ -414,5 +414,7 @@ N/A
        subject: string,
        instructor: string, 
     },
-}
+},
+...
+]
 ```
