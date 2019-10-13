@@ -341,3 +341,78 @@ Should post a payment to the student's history.
 Also add the current date to the posted payment.
 This payment should be broken up into its individual courses when the `get` request is called - apply discount, date, method to each course payment.
 ```
+
+## GET Account Search Query
+
+### Description
+Given a search query, look for its match in account models.
+
+### Request format
+GET: `/search/account/?query=query` 
+
+### Request Body 
+N/A
+
+### Response format 
+
+```
+{
+    first_name: string, 
+    last_name: string, 
+    role: string,
+    id: integer, 
+    email: string, 
+}
+```
+
+## GET Session Search Query
+
+### Description
+Given a search query, look for its match in session models.
+
+### Request format
+GET: `/search/session/?query=query` 
+
+### Request Body 
+N/A
+
+### Response format 
+
+```
+{
+    date: string, 
+    time: string, 
+    course: {
+       title: string, 
+       course_id: string, 
+       subject: string,
+       instructor: string, 
+    },
+}
+```
+
+## GET Course Search Query
+
+### Description
+Given a search query, look for its match in course models.
+
+### Request format
+GET: `/search/course/?query=query` 
+
+### Request Body 
+N/A
+
+### Response format 
+
+```
+{
+    date_start: string,
+    date_end: string, 
+    course: {
+       title: string, 
+       course_id: string, 
+       subject: string,
+       instructor: string, 
+    },
+}
+```
