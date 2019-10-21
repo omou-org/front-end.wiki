@@ -61,31 +61,29 @@ GET: `account/note/?user_id=2`
     }
 ]
 ```   
-## Update Notes by User
+## Update specific Note
 ### Description
-Request to update a specific note by a user
-### Sample call
-PUT: `/notes/` 
+Request to update a specific note with note id
+### Sample call (updates note with id=1 (first note in example above))
+PATCH: `account/note/1` 
 ### Request Body 
 ```
 {
-    note_id: 1,
-    title: "reminder for daniel to do things",
+    title: "reminder for daniel to do things"
 }
 ```
 ### Response Body 
 The updated note.
 ``` 
 {
-     note: {
-            note_id: 1,
-            title: "reminder for daniel to do things",
-            timestamp: "2020-01-22T16:55",
-            body: "This is a note to remind Daniel to finish this document",
-            important: true,
-            complete: false,
-      }
-  }
+    "id": 1,
+    "user": 2,
+    "timestamp": "2019-10-21T04:41:37.400653Z",
+    "title": "reminder for daniel to do things",
+    "body": "This is my note body. Yolo.",
+    "important": false,
+    "complete": false
+}
 ```   
 ## Get Accounts last updated
 ### Description
