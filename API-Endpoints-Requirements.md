@@ -37,28 +37,29 @@ none
 ### Description
 Request for all notes under the logged in user's account.
 ### Sample call
-GET: `/notes/` 
-### Request Body 
-```
-{
-    user_id: 4,
-}
-```
+GET: `account/note/?user_id=2` 
 ### Response Body: 
 ``` 
-{
-     notes: {
-        1: {
-            note_id: 1,
-            title: "",
-            timestamp: "2020-01-22T16:55",
-            body: "This is a note to remind Daniel to finish this document",
-            important: true,
-            complete: false,
-        }, 
-        ...
-      }
-  }
+[
+    {
+        "id": 1,
+        "user": 2,
+        "timestamp": "2019-10-21T04:41:37.400653Z",
+        "title": "Note Title",
+        "body": "This is my note body. Yolo.",
+        "important": false,
+        "complete": false
+    },
+    {
+        "id": 2,
+        "user": 2,
+        "timestamp": "2019-10-21T19:15:57.116555Z",
+        "title": "Note 2 Title",
+        "body": "This is my second note.",
+        "important": true,
+        "complete": false
+    }
+]
 ```   
 ## Update Notes by User
 ### Description
