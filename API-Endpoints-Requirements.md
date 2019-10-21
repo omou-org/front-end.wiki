@@ -64,7 +64,7 @@ GET: `account/note/?user_id=2`
 ## Update specific Note
 ### Description
 Request to update a specific note with note id
-Sample: Updates note (id=1) with new title (first note in example above)
+\newlineSample: Updates note (id=1) with new title (first note in example above)
 ### Sample call
 PATCH: `account/note/1` 
 ### Request Body 
