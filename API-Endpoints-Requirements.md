@@ -73,7 +73,7 @@ POST: `account/note/`
 ``` 
 {
     "user": 1,
-    "title": "Robin's New Note",
+    "title": "Daniel's New Note",
     "body": "This is the body.",
     "important": true,
     "complete": true
@@ -85,7 +85,7 @@ POST: `account/note/`
     "id": 3,
     "user": 1,
     "timestamp": "2019-10-22T20:08:58.809121Z",
-    "title": "Robin's New Note",
+    "title": "Daniel's New Note",
     "body": "This is the body.",
     "important": true,
     "complete": true
