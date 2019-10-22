@@ -28,7 +28,7 @@ none
             start: "2020-01-22T16:55",
             instructor_id: 33,
             num_students: 5,
-        }, 
+        },
         ...
       }
   }
@@ -38,6 +38,8 @@ none
 Request for all notes under the logged in user's account.
 ### Sample call
 GET: `account/note/?user_id=2` 
+### Request Body 
+none
 ### Response Body: 
 ``` 
 [
@@ -58,8 +60,36 @@ GET: `account/note/?user_id=2`
         "body": "This is my second note.",
         "important": true,
         "complete": false
-    }
+    },
+    ...
 ]
+```   
+## Create new Note
+### Description
+Request to create new note for specific user
+### Sample call
+POST: `account/note/` 
+### Request Body 
+``` 
+{
+    "user": 1,
+    "title": "Robin's New Note",
+    "body": "This is the body.",
+    "important": true,
+    "complete": true
+}
+``` 
+### Response Body: 
+``` 
+{
+    "id": 3,
+    "user": 1,
+    "timestamp": "2019-10-22T20:08:58.809121Z",
+    "title": "Robin's New Note",
+    "body": "This is the body.",
+    "important": true,
+    "complete": true
+}
 ```   
 ## Update specific Note
 ### Description
