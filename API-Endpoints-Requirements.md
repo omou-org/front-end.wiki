@@ -117,6 +117,27 @@ The updated note.
     "complete": false
 }
 ```   
+
+## Delete specific Note
+### Description
+Request to delete a specific note with note id
+<br/>
+Sample: Deletes note with id=1. If note with id=1 does not exist, 404 error is thrown.
+### Sample call
+DELETE: `account/note/1/` 
+### Request Body 
+``` 
+none
+``` 
+### Response Body 
+The updated note.
+```
+none
+```
+or
+```
+{"detail":"Not found."}
+```
 ## Get Accounts last updated
 ### Description
 Request to get a list of 15 accounts that were recently changed by anybody in the organization at the time of the request. This is to give the user quick access to make corrections/check recently updated information. 
