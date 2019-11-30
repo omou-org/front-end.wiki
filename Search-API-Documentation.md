@@ -1,0 +1,41 @@
+search result will return nothing if the query contains a non alpha numeric character
+ 
+Accounts Filters:
+ 
+profile:
+- "student"
+- "instructor"
+- "admin"
+ - “parent”
+grade:
+- integer from 1 ... 13
+^
+gradeFilter only active if profile set to student
+ 
+sort
+- "alphaAsc" (first name ascending)
+- "alphaDesc" (first name descending)
+- "idAsc"
+- "idDesc"
+ 
+ex) /search/account/?query=Bob&profile=Instructor&sort=idAsc
+"search for all instructors models that contain the word Bob. Return the results in ascending id order"
+ 
+Courses Filters:
+ 
+course:
+- "tutoring" (max_cap = 1)
+- "group" (max_cap <= 5)
+- "class" (max_cap > 5)
+ 
+availability:
+- "open" (course still contains open spots)
+- "filled" (course is filled)
+ 
+sort:
+- "dateAsc"
+- "dateDesc"
+- "timeAsc"
+- "timeDesc"
+ 
+ex) /search/courses/?query=Calculus& course=tutoring& availability=open&sort=idAsc
