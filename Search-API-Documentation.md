@@ -1,4 +1,6 @@
 search result will return nothing if the query contains a non alpha numeric character
+
+NOTE: "page" is a required param
  
 Accounts Filters:
  
@@ -18,7 +20,7 @@ sort
 - "idAsc"
 - "idDesc"
  
-ex) /search/account/?query=Bob&profile=Instructor&sort=idAsc
+ex) /search/account/?query=Bob&profile=Instructor&sort=idAsc&page=1
 "search for all instructors models that contain the word Bob. Return the results in ascending id order"
  
 Courses Filters:
