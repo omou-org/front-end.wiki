@@ -19,6 +19,8 @@ sort
 - "alphaDesc" (first name descending)
 - "idAsc"
 - "idDesc"
+- "updateAsc"
+- "updateDesc"
  
 ex) /search/account/?query=Bob&profile=Instructor&sort=idAsc&page=1
 "search for all instructors models that contain the word Bob. Return the results in ascending id order"
