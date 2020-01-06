@@ -432,15 +432,23 @@ N/A
 
 ```
 {
-    date: string, 
-    time: string, 
-    course: {
-       title: string, 
-       course_id: string, 
-       subject: string,
-       instructor: string, 
-    },
+    "count" : int
+    "page" : string
+    "results" : [
+        {
+            date: string, 
+            time: string, 
+            course: {
+               title: string, 
+               course_id: string, 
+               subject: string,
+               instructor: string, 
+            },
+        }
+        ...
+    ]
 }
+
 ```
 
 ## GET Course Search Query
@@ -457,16 +465,21 @@ N/A
 ### Response format 
 
 ```
-[{
-    date_start: string,
-    date_end: string, 
-    course: {
-       title: string, 
-       course_id: string, 
-       subject: string,
-       instructor: string, 
-    },
-},
-...
-]
+{
+    "count" : int
+    "page" : string
+    "results" : [
+    {
+            date_start: string,
+            date_end: string, 
+            course: {
+               title: string, 
+               course_id: string, 
+               subject: string,
+               instructor: string, 
+            },
+        },
+        ...
+    ]
+}
 ```
