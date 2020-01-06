@@ -43,3 +43,9 @@ sort:
 - "timeDesc"
  
 ex) /search/courses/?query=Calculus& course=tutoring& availability=open&sort=idAsc
+
+Return Body:
+
+count: total number of search results for given query 
+page: page number if specified. Else set to null
+results: list of serialized model JSON
