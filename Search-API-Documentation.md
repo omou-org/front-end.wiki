@@ -2,13 +2,14 @@ search result will return nothing if the query contains a non alpha numeric char
 
 NOTE: "page" is a required param
  
-Accounts Filters:
+## Accounts Filters:
  
 profile:
 - "student"
 - "instructor"
 - "admin"
  - “parent”
+
 grade:
 - integer from 1 ... 13
 ^
@@ -23,9 +24,10 @@ sort
 - "updateDesc"
  
 ex) /search/account/?query=Bob&profile=Instructor&sort=idAsc&page=1
+
 "search for all instructors models that contain the word Bob. Return the results in ascending id order"
  
-Courses Filters:
+## Courses Filters:
  
 course:
 - "tutoring" (max_cap = 1)
@@ -42,10 +44,10 @@ sort:
 - "timeAsc"
 - "timeDesc"
  
-ex) /search/courses/?query=Calculus& course=tutoring& availability=open&sort=idAsc
+ex) /search/courses/?query=Calculus&course=tutoring&availability=open&sort=idAsc
 
 Return Body:
 
-count: total number of search results for given query 
-page: page number if specified. Else set to null
-results: list of serialized model JSON
+* count: total number of search results for given query 
+* page: page number if specified. Else set to null
+* results: list of serialized model JSON
