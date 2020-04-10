@@ -52,7 +52,7 @@ sort:
 - "timeAsc"
 - "timeDesc"
  
-ex) /search/courses/?query=Calculus&course=tutoring&availability=open&sort=idAsc
+ex) /search/courses/?query=Calculus&course=tutoring&availability=open&sort=idAsc&page=2
 
 Return Body:
 
@@ -71,7 +71,7 @@ sort:
 - "timeAsc": earliest to latest
 - "timeDesc": latest to earliest
 
-ex) /search/session/?query=Calculus&time=today&sort=timeAsc
+ex) /search/session/?query=Calculus&time=today&sort=timeAsc&page=1
 
 Return Body:
 
