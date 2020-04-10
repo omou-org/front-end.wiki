@@ -1,3 +1,5 @@
+"query": some search query string <br>
+All search endpoints require the query parameter
 search result will return nothing if the query contains a non alpha numeric character
 
 NOTE: "page" is a required param
@@ -26,7 +28,13 @@ sort
 ex) /search/account/?query=Bob&profile=Instructor&sort=idAsc&page=1
 
 "search for all instructors models that contain the word Bob. Return the results in ascending id order"
- 
+
+Return Body:
+
+* count: total number of search results for given query 
+* page: page number if specified. Else set to null
+* results: list of serialized model JSON
+
 ## Courses Filters:
  
 course:
@@ -45,6 +53,25 @@ sort:
 - "timeDesc"
  
 ex) /search/courses/?query=Calculus&course=tutoring&availability=open&sort=idAsc
+
+Return Body:
+
+* count: total number of search results for given query 
+* page: page number if specified. Else set to null
+* results: list of serialized model JSON
+
+## Sessions Filters:
+
+time:
+- "today": all sessions from today
+- "past": all sessions before today
+- "future": all sessions after today
+
+sort:
+- "timeAsc": earliest to latest
+- "timeDesc": latest to earliest
+
+ex) /search/session/?query=Calculus&time=today&sort=timeAsc
 
 Return Body:
 
