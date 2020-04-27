@@ -1,8 +1,12 @@
-"query": some search query string <br>
-All search endpoints require the query parameter
-search result will return nothing if the query contains a non alpha numeric character
+Search Query
+- "query": some search query string <br>
+- All search endpoints require the query parameter
+- empty result if the query contains a non alpha numeric character
 
-NOTE: "page" is a required param
+Pagination
+- "page" and "size" are required parameters
+- "size": number of results per page
+- "page": page number
  
 ## Accounts Filters:
  
