@@ -114,8 +114,3 @@ query {
 ```
 
 </details>
-
-<details>
-<summary>How do I query Sessions?</summary>
-
-</details>
