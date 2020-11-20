@@ -20,7 +20,7 @@ activeAvailabilityList keeps track of all active availabities
 
 availabilityList keeps track of all availabilities. 
        
-    ```
+```
     createCourse(
         courseLink: "myzoomcall.com",
         courseLinkDescription: "This is the class link",
@@ -86,7 +86,7 @@ availabilityList keeps track of all availabilities.
             }
         }
     }
-    ```
+```
 </details>
 
 <details>
