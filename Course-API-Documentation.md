@@ -1,17 +1,27 @@
 # Course API
-The course api contains both courses and enrollments. 
+### This API touches Course, CourseAvailability, and Session models.
+**Course model** contains information pertinent to each course (tutoring/small group/class). The only scheduling info it stores is start_date and end_date.
 
-## Updating All Sessions
-To update all sessions, we need to make a PATCH request to "/course/catalog/{id}" and update the associated field. 
-Example: To edit all session start times, we will make a PATCH request to "/course/catalog/{id}" to update the start time.
+**CourseAvailability model** contains scheduling information regarding to weekly course sessions such as day of week, start/end time, and the number of sessions that belong to this availability. It has a relationship to Course.
 
-For this to work, all PATCH requests **must include** "start_time" and "end_time" even if these fields are not changed.
+**Session models** contains more specific info regarding scheduling and logistics such as start_datetime and end_datetime. It has a relationship to CourseAvailability.
 
-NOTE: end date can be changed. If it's changed then the course will extend until that date. 
+### Relationships:
+![](https://i.paste.pics/AQQQ1.png)
 
-Example Create Mutation
-```
-createCourse(
+<details>
+<summary>How do I create/edit a course?</summary>
+
+### Example create course mutation below (to edit a course just add "id: __id__")
+
+If a course availability is edited midway through, the old sessions and availabilities before the current date will be saved and can be accessed through sessions. The old availabilities will be set to active: false
+
+activeAvailabilityList keeps track of all active availabities
+
+availabilityList keeps track of all availabilities. 
+       
+    ```
+    createCourse(
         courseLink: "myzoomcall.com",
         courseLinkDescription: "This is the class link",
 
@@ -59,6 +69,53 @@ createCourse(
             courseLink
             courseLinkDescription
             courseLinkUpdatedAt
+
+            activeAvailabilityList {
+                id
+                dayOfWeek
+                startTime
+                endTime
+                numSessions
+            }
+            availabilityList {
+                id
+                dayOfWeek
+                startTime
+                endTime
+                numSessions
+            }
         }
     }
+    ```
+</details>
+
+<details>
+<summary>How do I query the sessions that belong to a specific availability?</summary>
+
+### You can query courseAvailability for the sessionSet
+
 ```
+query {
+    courseAvailability(availabilityId: 36) {
+        dayOfWeek
+        startTime
+        endTime
+
+        sessionSet {
+            id
+            title
+            course {
+                id
+                title
+            }
+        }
+    }
+}
+```
+
+</details>
+
+<details>
+<summary>How do I query Sessions?</summary>
+
+</details>
