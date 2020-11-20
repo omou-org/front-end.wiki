@@ -14,7 +14,9 @@
 
 ### Example create course mutation below (to edit a course just add "id: __id__")
 
-If a course availability is edited midway through, the old sessions and availabilities before the current date will be saved and can be accessed through sessions. The old availabilities will be set to active: false
+If a course availability is edited midway through, the old sessions and availabilities before the current date will be saved and can be accessed through sessions. The old availabilities will be set to active: false.
+
+To keep using an old availability when removing another availability or adding a new availability, simply specify it in the availabilities parameter again. It will stay active: true.
 
 activeAvailabilityList keeps track of all active availabities
 
