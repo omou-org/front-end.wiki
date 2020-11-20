@@ -94,6 +94,10 @@ availabilityList keeps track of all availabilities.
 
 ### You can query courseAvailability for the sessionSet
 
+Fun Fact: If there is a direct mapping relationship like Session -> CourseAvailability then you can use the attribute "model_name + Set" to query all.
+
+Ex) session + Set -> sessionSet
+
 ```
 query {
     courseAvailability(availabilityId: 36) {
