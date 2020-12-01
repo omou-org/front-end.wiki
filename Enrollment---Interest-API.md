@@ -1,4 +1,4 @@
-## How to create an interest? 
+### How to create an interest? 
 
 ```
 mutation {
@@ -21,7 +21,7 @@ mutation {
 }
 ```
 
-## How to get courses a parent is interested in?
+### How to get courses a parent is interested in?
 
 ```
 query {
@@ -42,7 +42,7 @@ query {
 }
 ```
 
-## How to get all parents interested in a course?
+### How to get all parents interested in a course?
 
 ```
 query {
