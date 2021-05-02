@@ -81,7 +81,7 @@ mutation {
 }
 ```
 
-Mutation for updating Business
+Mutation for updating Business (Owner only)
 - exception thrown if new name is the same as another business' name.
 - all old availabilities removed if new ones specified
 ```
